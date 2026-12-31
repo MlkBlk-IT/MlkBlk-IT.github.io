@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SlabLLM & SlabLLM Studio — CPU-Only MoE Inference with NVMe Direct-I/O</title>
+  <meta name="description" content="Run large Mixture-of-Experts (MoE) LLMs on 32 GB CPU-only Windows laptops with zero GPU. Native NVMe Direct-I/O slab paging, AVX-512 kernels, and bounded RAM.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mlkblk-it.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SlabLLM & SlabLLM Studio — CPU-Only MoE Inference with NVMe Direct-I/O">
+  <meta property="og:description" content="Run large Mixture-of-Experts (MoE) LLMs on 32 GB CPU-only Windows laptops with zero GPU. Native NVMe Direct-I/O slab paging, AVX-512 kernels, and bounded RAM.">
+  <meta property="og:url" content="https://mlkblk-it.github.io/">
+  <meta property="og:site_name" content="SlabLLM Suite">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="SlabLLM & SlabLLM Studio — CPU-Only MoE Inference with NVMe Direct-I/O">
+  <meta name="twitter:description" content="Run large Mixture-of-Experts (MoE) LLMs on 32 GB CPU-only Windows laptops with zero GPU. Native NVMe Direct-I/O slab paging, AVX-512 kernels, and bounded RAM.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "SlabLLM",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows",
+        "url": "https://github.com/MlkBlk-IT/SlabLLM",
+        "downloadUrl": "https://github.com/MlkBlk-IT/SlabLLM",
+        "author": { "@type": "Person", "name": "Malik Belkacemi" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "keywords": "SlabLLM, MoE inference, CPU-only, NVMe Direct-I/O, AVX-512, GGUF, bounded RAM"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "SlabLLM Studio",
+        "alternateName": "AVX512-Studio",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows",
+        "url": "https://github.com/MlkBlk-IT/AVX512-Studio",
+        "downloadUrl": "https://github.com/MlkBlk-IT/AVX512-Studio",
+        "author": { "@type": "Person", "name": "Malik Belkacemi" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "keywords": "SlabLLM Studio, local LLM, Windows AI, OpenAI-compatible API, Anthropic API, Tauri"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Segoe UI, system-ui, sans-serif; background: #0b0f14; color: #e8eef6; line-height: 1.55; }
+    main { max-width: 880px; margin: 0 auto; padding: 48px 20px 72px; }
+    h1 { font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.2; margin: 0 0 12px; }
+    p.lead { color: #b7c3d4; margin: 0 0 28px; }
+    .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    a.card { display: block; padding: 16px 18px; border: 1px solid #243041; border-radius: 12px; background: #121821; color: #e8eef6; text-decoration: none; }
+    a.card:hover { border-color: #4f8cff; }
+    a.card strong { display: block; margin-bottom: 6px; }
+    a.card span { color: #9aabc0; font-size: 0.95rem; }
+    footer { margin-top: 36px; color: #8ea0b5; font-size: 0.92rem; }
+    footer a { color: #8ec5ff; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>SlabLLM &amp; SlabLLM Studio</h1>
+    <p class="lead">CPU-only Mixture-of-Experts inference for Windows laptops. SlabLLM pages experts from NVMe with Direct-I/O and AVX-512 GGUF kernels under a bounded RAM ceiling. SlabLLM Studio is the desktop workstation and OpenAI/Anthropic gateway. Together they form the SlabLLM Suite.</p>
+    <div class="grid">
+      <a class="card" href="https://github.com/MlkBlk-IT/SlabLLM"><strong>SlabLLM</strong><span>CPU-only MoE inference engine</span></a>
+      <a class="card" href="https://github.com/MlkBlk-IT/AVX512-Studio"><strong>SlabLLM Studio</strong><span>Windows workstation and local gateway</span></a>
+      <a class="card" href="https://huggingface.co/datasets/MlkBlk/SlabLLM-v5.1.0-Christmas-Release"><strong>HF Release Dataset</strong><span>Permanent release mirror and archive</span></a>
+      <a class="card" href="https://huggingface.co/spaces/MlkBlk/SlabLLM-Portal"><strong>SlabLLM Portal</strong><span>Hugging Face landing space</span></a>
+      <a class="card" href="https://github.com/MlkBlk-IT/Smart-MCP-Router"><strong>Smart-MCP-Router</strong><span>Local MCP routing companion</span></a>
+      <a class="card" href="https://github.com/MlkBlk-IT/Unified-Memory-MCP"><strong>Unified-Memory-MCP</strong><span>Shared local memory companion</span></a>
+    </div>
+    <footer>
+      Maintained by Malik Belkacemi · <a href="https://github.com/MlkBlk-IT">github.com/MlkBlk-IT</a>
+    </footer>
+  </main>
+</body>
+</html>
