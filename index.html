@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SlabLLM & SlabLLM Studio — CPU-Only MoE Inference with NVMe Direct-I/O</title>
-  <meta name="description" content="Run large Mixture-of-Experts (MoE) LLMs on 32 GB CPU-only Windows laptops with zero GPU. Native NVMe Direct-I/O slab paging, AVX-512 kernels, and bounded RAM.">
+  <title>SlabLLM & SlabLLM Studio — MoE Inference with NVMe Direct-I/O</title>
+  <meta name="description" content="SlabLLM pages Mixture-of-Experts weights from NVMe with Direct-I/O under a bounded RAM ceiling. The v5.1.0 Windows x64 engine ships AVX2 and AVX-512 CPU backends plus Vulkan; slab-core also ships for Linux x64 and macOS arm64. SlabLLM Studio is the Windows desktop workstation and OpenAI/Anthropic gateway. Together they form the SlabLLM Suite.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://mlkblk-it.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="SlabLLM & SlabLLM Studio — CPU-Only MoE Inference with NVMe Direct-I/O">
-  <meta property="og:description" content="Run large Mixture-of-Experts (MoE) LLMs on 32 GB CPU-only Windows laptops with zero GPU. Native NVMe Direct-I/O slab paging, AVX-512 kernels, and bounded RAM.">
+  <meta property="og:title" content="SlabLLM & SlabLLM Studio — MoE Inference with NVMe Direct-I/O">
+  <meta property="og:description" content="SlabLLM pages Mixture-of-Experts weights from NVMe with Direct-I/O under a bounded RAM ceiling. The v5.1.0 Windows x64 engine ships AVX2 and AVX-512 CPU backends plus Vulkan; slab-core also ships for Linux x64 and macOS arm64. SlabLLM Studio is the Windows desktop workstation and OpenAI/Anthropic gateway. Together they form the SlabLLM Suite.">
   <meta property="og:url" content="https://mlkblk-it.github.io/">
   <meta property="og:site_name" content="SlabLLM Suite">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="SlabLLM & SlabLLM Studio — CPU-Only MoE Inference with NVMe Direct-I/O">
-  <meta name="twitter:description" content="Run large Mixture-of-Experts (MoE) LLMs on 32 GB CPU-only Windows laptops with zero GPU. Native NVMe Direct-I/O slab paging, AVX-512 kernels, and bounded RAM.">
+  <meta name="twitter:title" content="SlabLLM & SlabLLM Studio — MoE Inference with NVMe Direct-I/O">
+  <meta name="twitter:description" content="SlabLLM pages Mixture-of-Experts weights from NVMe with Direct-I/O under a bounded RAM ceiling. The v5.1.0 Windows x64 engine ships AVX2 and AVX-512 CPU backends plus Vulkan; slab-core also ships for Linux x64 and macOS arm64. SlabLLM Studio is the Windows desktop workstation and OpenAI/Anthropic gateway. Together they form the SlabLLM Suite.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -23,12 +23,13 @@
         "@type": "SoftwareApplication",
         "name": "SlabLLM",
         "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Windows",
+        "operatingSystem": "Windows, Linux, macOS",
+        "description": "SlabLLM pages Mixture-of-Experts weights from NVMe with Direct-I/O under a bounded RAM ceiling. The v5.1.0 Windows x64 engine ships AVX2 and AVX-512 CPU backends plus Vulkan; slab-core also ships for Linux x64 and macOS arm64. SlabLLM Studio is the Windows desktop workstation and OpenAI/Anthropic gateway. Together they form the SlabLLM Suite.",
         "url": "https://github.com/MlkBlk-IT/SlabLLM",
         "downloadUrl": "https://github.com/MlkBlk-IT/SlabLLM",
         "author": { "@type": "Person", "name": "Malik Belkacemi" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "keywords": "SlabLLM, MoE inference, CPU-only, NVMe Direct-I/O, AVX-512, GGUF, bounded RAM"
+        "keywords": "SlabLLM, MoE inference, NVMe Direct-I/O, GGUF, AVX2, AVX-512, Vulkan, bounded RAM"
       },
       {
         "@type": "SoftwareApplication",
@@ -36,11 +37,12 @@
         "alternateName": "AVX512-Studio",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Windows",
+        "description": "SlabLLM pages Mixture-of-Experts weights from NVMe with Direct-I/O under a bounded RAM ceiling. The v5.1.0 Windows x64 engine ships AVX2 and AVX-512 CPU backends plus Vulkan; slab-core also ships for Linux x64 and macOS arm64. SlabLLM Studio is the Windows desktop workstation and OpenAI/Anthropic gateway. Together they form the SlabLLM Suite.",
         "url": "https://github.com/MlkBlk-IT/AVX512-Studio",
         "downloadUrl": "https://github.com/MlkBlk-IT/AVX512-Studio",
         "author": { "@type": "Person", "name": "Malik Belkacemi" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "keywords": "SlabLLM Studio, local LLM, Windows AI, OpenAI-compatible API, Anthropic API, Tauri"
+        "keywords": "SlabLLM Studio, local LLM, OpenAI-compatible API, Anthropic API, Tauri"
       }
     ]
   }
@@ -64,10 +66,10 @@
 <body>
   <main>
     <h1>SlabLLM &amp; SlabLLM Studio</h1>
-    <p class="lead">CPU-only Mixture-of-Experts inference for Windows laptops. SlabLLM pages experts from NVMe with Direct-I/O and AVX-512 GGUF kernels under a bounded RAM ceiling. SlabLLM Studio is the desktop workstation and OpenAI/Anthropic gateway. Together they form the SlabLLM Suite.</p>
+    <p class="lead">SlabLLM pages Mixture-of-Experts weights from NVMe with Direct-I/O under a bounded RAM ceiling. The v5.1.0 Windows x64 engine ships AVX2 and AVX-512 CPU backends plus Vulkan; slab-core also ships for Linux x64 and macOS arm64. SlabLLM Studio is the Windows desktop workstation and OpenAI/Anthropic gateway. Together they form the SlabLLM Suite.</p>
     <div class="grid">
-      <a class="card" href="https://github.com/MlkBlk-IT/SlabLLM"><strong>SlabLLM</strong><span>CPU-only MoE inference engine</span></a>
-      <a class="card" href="https://github.com/MlkBlk-IT/AVX512-Studio"><strong>SlabLLM Studio</strong><span>Windows workstation and local gateway</span></a>
+      <a class="card" href="https://github.com/MlkBlk-IT/SlabLLM"><strong>SlabLLM</strong><span>Windows x64 MoE engine with AVX2, AVX-512, and Vulkan</span></a>
+      <a class="card" href="https://github.com/MlkBlk-IT/AVX512-Studio"><strong>SlabLLM Studio</strong><span>Windows desktop workstation and OpenAI/Anthropic gateway</span></a>
       <a class="card" href="https://huggingface.co/datasets/MlkBlk/SlabLLM-v5.1.0-Christmas-Release"><strong>HF Release Dataset</strong><span>Permanent release mirror and archive</span></a>
       <a class="card" href="https://huggingface.co/spaces/MlkBlk/SlabLLM-Portal"><strong>SlabLLM Portal</strong><span>Hugging Face landing space</span></a>
       <a class="card" href="https://github.com/MlkBlk-IT/Smart-MCP-Router"><strong>Smart-MCP-Router</strong><span>Local MCP routing companion</span></a>
